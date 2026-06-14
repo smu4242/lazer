@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-factory": {
+      "source": {
+        "source": "github",
+        "repo": "smu4242/claude-factory"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "pr-review@claude-factory": true,
+    "planning@claude-factory": true
+  }
+}
